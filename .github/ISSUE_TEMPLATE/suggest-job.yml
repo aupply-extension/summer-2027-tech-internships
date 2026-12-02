@@ -1,0 +1,44 @@
+name: Suggest an internship
+description: Submit an open 2026 or Summer 2027 software engineering or tech internship with a direct employer apply link.
+title: "[Internship] Company - Role Title"
+labels: ["internship-suggestion"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+      placeholder: e.g. Stripe, Cloudflare, Coinbase
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Internship title
+      placeholder: e.g. Software Engineer Intern (Summer 2027)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct employer or ATS application URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location (US or India)
+      placeholder: e.g. San Francisco, CA / Seattle, WA / Bengaluru, India
+    validations:
+      required: true
+  - type: dropdown
+    id: term
+    attributes:
+      label: Term
+      options:
+        - Summer 2027
+        - Winter / Spring 2027
+        - Fall 2026 / Co-op
+        - Rolling / Year-round
+    validations:
+      required: false

@@ -1,0 +1,28 @@
+name: Report a closed internship
+description: Flag an internship listing that is no longer accepting applications.
+title: "[Closed] Company - Internship Title"
+labels: ["closed-job"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company and internship title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Listed apply URL
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Closed / no longer accepting applications
+        - Redirects to generic careers page
+        - 404 / page not found
+        - Not an internship
+    validations:
+      required: true
